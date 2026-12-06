@@ -1,0 +1,20 @@
+<meta>
+	<info name="mstu group scale" author="Sorata" type="script" version="1.0.0"/>
+	<min_mta_version client="1.6.0"/>
+	<oop>false</oop>
+	<script src="client/scalemath.lua" type="client"/>
+	<script src="client/mstulink.lua" type="client"/>
+	<script src="client/keystore.lua" type="client"/>
+	<script src="client/scale.lua" type="client"/>
+	<script src="client/panel.lua" type="client"/>
+	<script src="server/settings.lua" type="server"/>
+	<script src="server/patcher.lua" type="server"/>
+	<aclrequest>
+		<right name="general.ModifyOtherObjects" access="true"/>
+		<right name="function.refreshResources" access="true"/>
+		<right name="function.restartResource" access="true"/>
+	</aclrequest>
+	<settings>
+		<setting name="*mstuResources" value="mstu,mstu16" friendlyname="mstu resources" desc="mstu resources to scale groups for, comma separated"/>
+	</settings>
+</meta>
